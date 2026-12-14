@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲合集_亚洲文化影像选集_亚洲合集精选专题</title>
+<meta name="description" content="亚洲合集官方专题站，汇聚东亚与东南亚影像、音乐、旅行与设计内容，提供亚洲合集精选策划、专题导览与收藏推荐。">
+<meta name="keywords" content="亚洲合集,亚洲影像,亚洲文化,合集专题,精选选集">
+<meta name="author" content="亚洲合集">
+<meta name="theme-color" content="#0f3d54">
+<link rel="canonical" href="https://www.yazhouheji.example/">
+<meta property="og:title" content="亚洲合集_亚洲文化影像选集_亚洲合集精选专题">
+<meta property="og:description" content="亚洲合集官方专题站，汇聚东亚与东南亚影像、音乐、旅行与设计内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f3d54;
+  --brand-2:#127c8c;
+  --accent:#e0a458;
+  --accent-2:#f2c14e;
+  --ink:#12232b;
+  --ink-soft:#41545e;
+  --line:#d8e3e8;
+  --surface:#f4f8fa;
+  --surface-2:#eaf2f6;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,84,.10);
+  --shadow-lg:0 22px 50px rgba(15,61,84,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--brand)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== 顶部公告 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf6f8;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0}
+.topbar b{color:var(--accent-2);font-weight:700}
+
+/* ===== 头部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.8rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;font-size:1.32rem;font-weight:800;
+  color:var(--brand);letter-spacing:.04em;flex-shrink:0;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.55rem .85rem;border-radius:10px;font-size:.94rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--surface-2);color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:13.5rem;padding:.52rem .9rem .52rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);font-size:.88rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s,width .25s;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--brand-2);background:#fff;
+  box-shadow:0 0 0 3px rgba(18,124,140,.18);width:16rem;
+}
+.search-icon{position:absolute;left:.72rem;font-size:.85rem;color:var(--brand-2);pointer-events:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;font-weight:700;
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(18,124,140,.16),transparent 55%),
+    radial-gradient(circle at 88% 8%,rgba(224,164,88,.18),transparent 50%),
+    linear-gradient(160deg,#f7fbfc 0%,#eef6f9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+  padding:4.2rem 0 4rem;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;
+  color:var(--brand-2);background:#fff;border:1px solid var(--line);
+  padding:.34rem .85rem;border-radius:999px;margin-bottom:1.1rem;box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);line-height:1.24;margin:0 0 1rem;
+  color:var(--brand);letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2);border-bottom:4px solid var(--accent-2)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.7rem;max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.5rem;border-radius:12px;font-size:.96rem;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(15,61,84,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%;
+}
+.hero-chip{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.75rem 1rem;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.6rem;
+  font-size:.83rem;font-weight:700;color:var(--brand);border-left:4px solid var(--accent);
+}
+
+/* ===== 通用区块 ===== */
+section{padding:4rem 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head .eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .7rem;color:var(--brand);line-height:1.32}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.99rem}
+.alt{background:var(--surface)}
+
+/* ===== 分类导航 chips ===== */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.6rem;padding:0;list-style:none}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bfd6de}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--surface-2)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,61,84,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.24rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand);line-height:1.42}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:#6a7f89;flex-wrap:wrap}
+.card-meta .dot{width:2px;height:2px;border-radius:50%;background:#9fb4bd}
+.card-foot{
+  display:flex;align-items:center;gap:.5rem;margin-top:.5rem;
+  padding-top:.75rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .72rem;
+  font-size:.78rem;font-weight:700;color:var(--ink-soft);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#fff}
+.mini-btn.liked{background:#fdeef1;border-color:#f0a8b8;color:#c0344f}
+.mini-btn.saved{background:#eef7f0;border-color:#9ecfa8;color:#2f7d47}
+.empty-msg{
+  display:none;padding:1.2rem 1.4rem;border-radius:12px;background:var(--surface-2);
+  color:var(--ink-soft);font-size:.92rem;border:1px dashed #b9cfd8;
+}
+.empty-msg.show{display:block}
+
+/* ===== 深度解析 / 时间轴 ===== */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  display:grid;grid-template-columns:6.5rem 1fr;gap:1.2rem;background:#fff;
+  border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.3rem;
+  transition:box-shadow .22s,border-color .22s;
+}
+.timeline li:hover{box-shadow:var(--shadow);border-color:#bfd6de}
+.timeline .yr{font-weight:800;color:var(--brand-2);font-size:1rem;letter-spacing:.04em}
+.timeline h3{margin:.1rem 0 .35rem;font-size:1rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== 作者 / 人物 ===== */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.person img{
+  width:5.2rem;height:5.2rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid var(--surface-2);
+}
+.person h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand)}
+.person .role{font-size:.8rem;color:var(--brand-2);font-weight:700;margin-bottom:.55rem;display:block}
+.person p{font-size:.85rem;color:var(--ink-soft);margin:0}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:0 1.2rem;transition:box-shadow .2s,border-color .2s;
+}
+details[open]{box-shadow:var(--shadow);border-color:#bfd6de}
+summary{
+  cursor:pointer;padding:1.05rem 0;font-weight:700;color:var(--brand);font-size:.99rem;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";font-size:1.1rem;color:var(--brand-2);font-weight:700}
+details[open] summary::after{content:"－"}
+details .faq-body{padding:0 0 1.15rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== 数据条 ===== */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem;
+  text-align:center;
+}
+.metric strong{display:block;font-size:1.75rem;color:var(--brand);line-height:1.2}
+.metric span{font-size:.83rem;color:var(--ink-soft)}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#0b2c3d 70%);
+  color:#e9f4f7;border-radius:22px;padding:2.8rem 2.4rem;
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.4rem,2.6vw,1.95rem);color:#fff}
+.cta p{margin:0;color:#b9d6de;font-size:.96rem;max-width:38em}
+.cta .btn-primary{background:var(--accent);color:#20303a}
+.cta .btn-primary:hover{background:var(--accent-2);color:#1a2a33}
+
+/* ===== 页脚 ===== */
+footer.site-footer{background:#0c2a38;color:#a8c4ce;padding:3.4rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+.footer-grid h4{color:#fff;font-size:.94rem;margin:0 0 .9rem;letter-spacing:.04em}
+.footer-grid p{font-size:.88rem;margin:0 0 .8rem;line-height:1.8}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.footer-grid a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.7rem;font-size:.8rem;color:#7fa0ac;
+}
+
+/* ===== 悬浮控件 ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;font-weight:700;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12232b;color:#eaf6f8;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:var(--shadow-lg);opacity:0;
+  pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:3rem 0}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/9}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;text-align:left}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .topbar .wrap{font-size:.75rem}
+  .nav-toggle{display:inline-flex;margin-left:auto}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+    padding:.6rem 4vw 1rem;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .6rem}
+  .header-actions .search-box{display:none}
+  .header-inner{flex-wrap:wrap;position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.5rem}
+  .people{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.4rem;border-radius:18px}
+  section{padding:3rem 0}
+  .hero-stats{gap:1.2rem}
+  .hero-media img{aspect-ratio:4/3}
+  .hero-chip{left:.4rem;bottom:.6rem;font-size:.76rem;padding:.55rem .8rem}
+}
+@media (max-width:480px){
+  .people{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .hero-stats div strong{font-size:1.25rem}
+  .logo{font-size:1.12rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>亚洲合集 · 2026 年度专题持续更新中</span>
+    <span>第 <b>48</b> 期精选已上线</span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="亚洲合集首页">
+      <span class="logo-mark" aria-hidden="true">亚</span>
+      <span>亚洲合集</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#selections">精选合集</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#people">创作者</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <label class="sr-only" for="searchInput">搜索亚洲合集内容</label>
+        <input id="searchInput" type="search" placeholder="搜索合集、城市或主题" autocomplete="off">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">✦ 亚洲合集 · 官方专题</span>
+        <h1 id="heroTitle">亚洲合集：把亚洲的<em>日常之美</em>收进一个专题</h1>
+        <p class="lead">
+          亚洲合集是一份持续更新的影像与文化选集，用影像、声音与文字记录东亚、东南亚与南亚的城市肌理、节庆技艺与生活美学。我们不做走马观花的清单，而是把每一份亚洲合集都拆解成可读、可看、可收藏的章节，让地域之间的距离因为细节而缩短。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#selections">浏览精选合集</a>
+          <a class="btn btn-ghost" href="#insight">了解选题方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48</strong><span>期主题亚洲合集</span></div>
+          <div><strong>126</strong><span>位合作创作者</span></div>
+          <div><strong>19</strong><span>座记录城市</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1000&q=70"
+             alt="亚洲城市夜晚的街灯与人群构成亚洲合集专题的典型画面" width="1000" height="800" loading="eager">
+        <div class="hero-chip">本期主编推荐 · 城市微光</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选合集 -->
+  <section id="selections">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collections</span>
+        <h2>本期亚洲合集精选：六个可收藏的观看入口</h2>
+        <p>每一份亚洲合集都对应一个具体的生活场景。你可以按主题筛选，也可以直接搜索城市名，快速找到与当下心情最贴近的那一辑。</p>
+      </div>
+
+      <ul class="chips" id="filterChips" aria-label="合集主题筛选">
+        <li><button class="chip" data-filter="all" aria-pressed="true">全部</button></li>
+        <li><button class="chip" data-filter="city" aria-pressed="false">城市</button></li>
+        <li><button class="chip" data-filter="craft" aria-pressed="false">工艺</button></li>
+        <li><button class="chip" data-filter="food" aria-pressed="false">饮食</button></li>
+        <li><button class="chip" data-filter="sound" aria-pressed="false">声音</button></li>
+      </ul>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="city" data-keywords="东京 城市 夜景 亚洲合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=800&q=70"
+                 alt="东京清晨街道上的行人与电车，收录于亚洲合集城市系列" loading="lazy" width="800" height="500">
+            <span class="card-badge">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>东京：末班车之后的三小时</h3>
+            <p>从新宿的便利店开始，走到清澄白河的仓库咖啡，亚洲合集用一条步行路线记录城市呼吸的节奏变化。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span><span class="dot"></span><span>阅读 12 分钟</span>
+            </div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="86" aria-label="点赞这篇亚洲合集">♥ <span>86</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="京都 染织 工艺 亚洲合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=70"
+                 alt="京都工坊里的染织工具与布料细节，属于亚洲合集工艺专题" loading="lazy" width="800" height="500">
+            <span class="card-badge">工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>京都染织：一块布的四季</h3>
+            <p>蓝染的发酵缸、蓼蓝的采收期、以及老师傅手腕上的力道，亚洲合集把一件衣服的时间成本说清楚。</p>
+            <div class="card-meta">
+              <span>2026-11-19</span><span class="dot"></span><span>阅读 15 分钟</span>
+            </div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="64" aria-label="点赞这篇亚洲合集">♥ <span>64</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="曼谷 街头 饮食 亚洲合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=800&q=70"
+                 alt="曼谷夜市摊位上的热汤与香料，亚洲合集街头饮食辑" loading="lazy" width="800" height="500">
+            <span class="card-badge">饮食</span>
+          </div>
+          <div class="card-body">
+            <h3>曼谷夜市：香菜的十种位置</h3>
+            <p>同一种香料如何在不同摊主手里变成完全不同的表达，亚洲合集走访了七个街区与十九个摊位。</p>
+            <div class="card-meta">
+              <span>2026-11-06</span><span class="dot"></span><span>阅读 10 分钟</span>
+            </div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="102" aria-label="点赞这篇亚洲合集">♥ <span>102</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sound" data-keywords="首尔 声音 音乐 亚洲合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+                 alt="首尔地下音乐现场的灯光与音响设备，亚洲合集声音系列" loading="lazy" width="800" height="500">
+            <span class="card-badge">声音</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔地下：三十平方米的现场</h3>
+            <p>从弘大到圣水洞，小空间的声学条件决定了听众的入场方式，亚洲合集整理了五组独立音乐人的现场笔记。</p>
+            <div class="card-meta">
+              <span>2026-10-27</span><span class="dot"></span><span>阅读 11 分钟</span>
+            </div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="73" aria-label="点赞这篇亚洲合集">♥ <span>73</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="台北 巷弄 社区 亚洲合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=70"
+                 alt="台北巷弄里的老式招牌与骑楼，亚洲合集城市漫步辑" loading="lazy" width="800" height="500">
+            <span class="card-badge">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>台北巷弄：骑楼下的下午四点</h3>
+            <p>当阳光斜切进骑楼，招牌的影子会和行人的影子重叠。亚洲合集用三万字记录了十二条巷子的声音地图。</p>
+            <div class="card-meta">
+              <span>2026-10-15</span><span class="dot"></span><span>阅读 13 分钟</span>
+            </div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="91" aria-label="点赞这篇亚洲合集">♥ <span>91</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="苏州 园林 手艺 亚洲合集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=800&q=70"
+                 alt="苏州园林的白墙与窗棂光影，亚洲合集园林美学专题" loading="lazy" width="800" height="500">
+            <span class="card-badge">工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>苏州园林：一扇窗的取景语法</h3>
+            <p>漏窗不是装饰，而是被计算过的构图工具。亚洲合集用九组对照图解释框景、借景与对景的差别。</p>
+            <div class="card-meta">
+              <span>2026-10-02</span><span class="dot"></span><span>阅读 14 分钟</span>
+            </div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="58" aria-label="点赞这篇亚洲合集">♥ <span>58</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-msg" id="emptyMsg">没有找到与当前筛选匹配的亚洲合集，试试换一个关键词或点击“全部”。</p>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section class="alt" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2>亚洲合集的选题方法：三条被反复验证的线索</h2>
+        <p>我们相信，一份好的亚洲合集不该只是把好照片堆在页面上。以下三条线索，是过去一年中编辑部最常用的判断维度。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="yr">线索 01</span>
+          <div>
+            <h3>从「一个动作」开始，而不是从一个景点开始</h3>
+            <p>与其写“某某地著名的寺庙”，不如追问“早上七点，谁第一个打开那扇门”。亚洲合集偏好从具体动作切入，因为动作自带时间、人物与空间，读者更容易在想象里落地。</p>
+          </div>
+        </li>
+        <li>
+          <span class="yr">线索 02</span>
+          <div>
+            <h3>让材料自己说话</h3>
+            <p>陶土的颗粒、竹篾的弹性、织物的密度——材质的差异往往比形容词更有说服力。每一期亚洲合集都会保留至少一段对材料的手感描述，这是我们在编辑阶段绝不删减的部分。</p>
+          </div>
+        </li>
+        <li>
+          <span class="yr">线索 03</span>
+          <div>
+            <h3>把采访对象的犹豫也写进去</h3>
+            <p>遇到难题时的停顿、改口与自我修正，比流畅的结论更接近真实。亚洲合集允许受访者保留不完美的表达，这也是专题可信度的重要来源。</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="metrics" style="margin-top:2.2rem">
+        <div class="metric"><strong>0.8</strong><span>平均每期图片张数（百）</span></div>
+        <div class="metric"><strong>3.2万</strong><span>单期平均阅读字数</span></div>
+        <div class="metric"><strong>72%</strong><span>读者完整读完比例</span></div>
+        <div class="metric"><strong>4.9</strong><span>年度读者满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Creators</span>
+        <h2>参与亚洲合集的四位常驻创作者</h2>
+        <p>他们分别来自影像、田野记录、声音采集与设计研究，长期与亚洲合集保持线下的共同行走与拍摄。</p>
+      </div>
+
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70"
+               alt="亚洲合集影像创作者林知远的工作肖像" loading="lazy" width="300" height="300">
+          <h3>林知远</h3>
+          <span class="role">影像创作者</span>
+          <p>专注城市清晨与末班车时段的长曝光记录，负责亚洲合集的视觉基调。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70"
+               alt="亚洲合集田野记录者杜清和的工作肖像" loading="lazy" width="300" height="300">
+          <h3>杜清和</h3>
+          <span class="role">田野记录者</span>
+          <p>常年在东南亚村落做口述史整理，为亚洲合集提供一手访谈素材。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=70"
+               alt="亚洲合集声音采集师苏若溪的工作肖像" loading="lazy" width="300" height="300">
+          <h3>苏若溪</h3>
+          <span class="role">声音采集师</span>
+          <p>用便携录音设备收集市场、车站与老屋的声音切片，构建亚洲合集的听觉档案。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70"
+               alt="亚洲合集设计研究者陈砚之的工作肖像" loading="lazy" width="300" height="300">
+          <h3>陈砚之</h3>
+          <span class="role">设计研究者</span>
+          <p>关注招牌、窗格与公共家具的日常设计，为亚洲合集撰写结构解析类稿件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问答 -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于亚洲合集的常见问题</h2>
+        <p>以下是读者在订阅与投稿前最常问到的几个问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>亚洲合集的更新频率是怎样的？</summary>
+          <div class="faq-body">常规状态下每两周发布一期主题亚洲合集，年度会额外制作两份大型专题。如果遇到需要长时间跟拍的选题，我们会提前在订阅邮件中说明延期原因，而不是仓促上线。</div>
+        </details>
+        <details>
+          <summary>我可以向亚洲合集投稿吗？</summary>
+          <div class="faq-body">可以。我们欢迎影像、文字、声音三类投稿，尤其欢迎带有明确拍摄时间与地点说明的作品。投稿时请附上简短的选题动机说明，编辑部会在七个工作日内回复是否进入下一步沟通。</div>
+        </details>
+        <details>
+          <summary>页面上的点赞与收藏会保存吗？</summary>
+          <div class="faq-body">当前版本的点赞与收藏状态保存在你本地浏览器中，用于快速回看感兴趣的内容；清除浏览器数据后状态会重置。后续版本会提供登录同步能力。</div>
+        </details>
+        <details>
+          <summary>亚洲合集的内容是否可以转载？</summary>
+          <div class="faq-body">非商业用途的转载请保留署名与原文链接即可；商业用途或机构内部分发，请先通过页脚邮箱联系授权。我们不会对合理的引用设置障碍，但希望标注清楚来源。</div>
+        </details>
+        <details>
+          <summary>专题中的城市信息会被持续更新吗？</summary>
+          <div class="faq-body">会。已经上线的亚洲合集专题，在有新的实地走访结果时会追加“补记”段落，而不是直接改写原文，以便读者对照时间线理解变化。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅亚洲合集，每期上线第一时间收到</h2>
+          <p>我们会把当期主题、收录城市与创作者名单整理成一封简短的邮件，不发广告，不做二次转卖。你也可以把本页链接复制给同样关心亚洲日常的朋友。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <a class="btn btn-primary" href="#selections">回到精选合集</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>亚洲合集</h4>
+        <p>亚洲合集是一份以影像、声音与文字记录亚洲日常的官方专题站，持续更新城市、工艺、饮食与声音四类主题。</p>
+        <p>联系邮箱：hello@yazhouheji.example</p>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#selections">精选合集</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#people">创作者</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#selections">东京城市微光</a></li>
+          <li><a href="#selections">京都染织工艺</a></li>
+          <li><a href="#selections">曼谷夜市饮食</a></li>
+          <li><a href="#selections">首尔地下现场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">邮件订阅</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#insight">选题线索</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲合集 · 保留所有权利</span>
+      <span>内容与影像版权归各创作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yazhouheji.example/#website",
+      "name":"亚洲合集",
+      "url":"https://www.yazhouheji.example/",
+      "description":"亚洲合集官方专题站，汇聚东亚与东南亚影像、音乐、旅行与设计内容。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.yazhouheji.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yazhouheji.example/#org",
+      "name":"亚洲合集",
+      "url":"https://www.yazhouheji.example/",
+      "email":"hello@yazhouheji.example",
+      "description":"以影像、声音与文字记录亚洲日常的文化内容品牌，持续策划主题亚洲合集。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var desc = card.querySelector('p').textContent.toLowerCase();
+      var alt = card.querySelector('img').alt.toLowerCase();
+      var kw = (card.dataset.keywords || '').toLowerCase();
+      var text = title + ' ' + desc + ' ' + alt + ' ' + kw;
+      var qMatch = !q || text.indexOf(q) > -1;
+      var show = catMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var debounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      span.textContent = n;
+      showToast(liked ? '已为这份亚洲合集点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      var next = !saved;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('saved', next);
+      btn.textContent = next ? '★ 已收藏' : '☆ 收藏';
+      showToast(next ? '已收藏到你的清单' : '已从收藏中移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('亚洲合集链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('亚洲合集链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
