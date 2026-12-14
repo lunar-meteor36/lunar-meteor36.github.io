@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vlog溏心91_原创影像日志_生活记录频道</title>
+<meta name="description" content="vlog溏心91是专注原创影像日志的创作频道，记录城市漫游、手冲咖啡、胶片色调与日常片段，分享拍摄思路与剪辑心得。">
+<meta name="keywords" content="vlog溏心91,原创影像日志,生活记录频道,城市漫游vlog,胶片色调">
+<meta name="author" content="vlog溏心91">
+<meta property="og:title" content="vlog溏心91_原创影像日志_生活记录频道">
+<meta property="og:description" content="vlog溏心91专注原创影像日志，记录城市漫游、手冲咖啡、胶片色调与日常片段。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://vlogtangxin91.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "vlog溏心91",
+  "alternateName": "溏心91影像日志",
+  "description": "vlog溏心91是专注原创影像日志的创作频道，记录城市漫游、手冲咖啡、胶片色调与日常片段。",
+  "url": "https://vlogtangxin91.example/",
+  "logo": "https://vlogtangxin91.example/logo.png",
+  "sameAs": ["https://vlogtangxin91.example/works"],
+  "foundingDate": "2021-05-18",
+  "slogan": "把平凡的一天，拍成值得回放的片段"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2f8f86;
+  --brand-deep:#124744;
+  --accent:#e0703c;
+  --accent-soft:#f6d9c8;
+  --ink:#15201f;
+  --ink-2:#3d4b49;
+  --line:#d9e4e2;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,71,68,.09);
+  --shadow-lg:0 18px 46px rgba(18,71,68,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.7rem 1.1rem;z-index:200}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,247,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;color:var(--brand-deep)}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:50%;
+  background:conic-gradient(from 200deg,var(--brand),var(--brand-2),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(31,111,107,.35);flex:0 0 auto;
+}
+.logo-text small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.16em}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(31,111,107,.1);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;background:var(--brand-deep);color:#fff;border:0;border-radius:10px;
+  width:2.9rem;height:2.7rem;font-size:1.3rem;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle:hover{background:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,var(--brand-deep) 0%,var(--brand) 46%,#2f6b63 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(3rem,8vw,5.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-14vw;top:-16vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,112,60,.55),rgba(224,112,60,0) 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;position:relative;z-index:2}
+.hero-tag{
+  display:inline-block;padding:.35rem .95rem;border-radius:999px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.32);font-size:.82rem;letter-spacing:.12em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);margin-bottom:.5rem;color:#fff}
+.hero h1 span{color:var(--accent-soft)}
+.hero-lead{font-size:clamp(1rem,1.7vw,1.12rem);color:rgba(255,255,255,.88);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:2px solid transparent;transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(224,112,60,.35)}
+.btn-primary:hover{background:#c95c29;color:#fff;transform:translateY(-3px);box-shadow:0 16px 30px rgba(224,112,60,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);transform:translateY(-3px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--accent-soft)}
+.hero-stats div span{font-size:.83rem;color:rgba(255,255,255,.78)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  border:6px solid rgba(255,255,255,.14);
+}
+.hero-badge{
+  position:absolute;left:-1rem;bottom:1.6rem;background:#fff;color:var(--brand-deep);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow-lg);font-size:.85rem;font-weight:700;
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.78)}}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:52em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+}
+.eyebrow::before{content:"";width:1.8rem;height:2px;background:var(--accent);display:block}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.15rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#eaf2f1}
+
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeae9}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.chip{
+  position:absolute;left:.9rem;top:.9rem;background:rgba(18,71,68,.86);color:#fff;
+  font-size:.74rem;padding:.28rem .7rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.45rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#607370}
+.card-foot .meta{display:flex;gap:.75rem;flex-wrap:wrap}
+
+/* ---------- Filter & search ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;
+  cursor:pointer;font-size:.88rem;font-family:inherit;transition:all .25s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.tag-btn.is-active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep);box-shadow:0 6px 16px rgba(18,71,68,.24)}
+.search-box{position:relative;display:flex;align-items:center;min-width:min(280px,100%)}
+.search-box input{
+  width:100%;padding:.65rem 1rem .65rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);transition:border-color .25s,box-shadow .25s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,143,134,.16)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;font-size:.9rem;opacity:.65}
+.empty-tip{display:none;padding:2.4rem 1rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* ---------- Works actions ---------- */
+.actions{display:flex;gap:.55rem;margin-top:.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .22s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-deep);background:rgba(31,111,107,.07)}
+.act.is-liked{background:rgba(224,112,60,.13);border-color:var(--accent);color:#b5511f;font-weight:700}
+.act.is-saved{background:rgba(31,111,107,.13);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* ---------- About / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.split-media{position:relative}
+.split-media::before{
+  content:"";position:absolute;inset:auto -14px -14px auto;width:56%;height:60%;
+  border:2px solid var(--accent);border-radius:var(--radius);z-index:-1;
+}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.85rem}
+.feature-list li{display:flex;gap:.8rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+.feature-list .ic{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:9px;background:rgba(31,111,107,.12);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.feature-list strong{display:block;color:var(--brand-deep);font-size:.98rem}
+.feature-list span{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.faq-item.open{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"＋";font-size:1.1rem;color:var(--accent);transition:transform .3s;flex:0 0 auto}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-q:hover{background:rgba(31,111,107,.05)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block;animation:fadeIn .32s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* ---------- Timeline ---------- */
+.timeline{display:grid;gap:1rem;position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent-soft))}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;box-shadow:var(--shadow)}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:1.35rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px rgba(224,112,60,.3);
+}
+.tl-item h3{font-size:1rem;margin-bottom:.3rem;color:var(--brand-deep)}
+.tl-item time{font-size:.78rem;letter-spacing:.08em;color:var(--brand-2);font-weight:700}
+.tl-item p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%,#33786f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);text-align:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;left:-8%;top:-40%;width:36%;height:180%;
+  background:radial-gradient(circle,rgba(224,112,60,.4),transparent 70%);
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem);position:relative}
+.cta p{color:rgba(255,255,255,.85);max-width:44em;margin:0 auto 1.5rem;position:relative}
+.cta .field{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;position:relative}
+.cta input{
+  flex:1 1 260px;max-width:340px;padding:.8rem 1.1rem;border-radius:999px;border:0;font-size:.95rem;font-family:inherit;
+}
+.cta input:focus{outline:3px solid var(--accent-soft)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0e2c2a;color:#c6d8d6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.06em}
+.site-footer a{color:#c6d8d6;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-soft)}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.site-footer .brand-line{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.7rem;display:flex;align-items:center;gap:.55rem}
+.footer-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.foot-btn{
+  background:rgba(255,255,255,.08);color:#dce9e7;border:1px solid rgba(255,255,255,.2);border-radius:999px;
+  padding:.45rem .95rem;font-size:.83rem;cursor:pointer;font-family:inherit;transition:all .25s;
+}
+.foot-btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fb5b2}
+
+/* ---------- Toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:var(--brand-deep);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow-lg);z-index:300;
+  transition:transform .38s cubic-bezier(.2,.8,.3,1);pointer-events:none;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:3rem;height:3rem;border-radius:50%;border:0;
+  background:var(--brand-deep);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .32s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--accent)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .hero-badge{left:auto;right:1rem;bottom:1rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 0;
+  }
+  .main-nav.open{display:block;animation:fadeIn .25s ease}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:0 .8rem}
+  .main-nav a{padding:.8rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split-media::before{display:none}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .copyright{flex-direction:column}
+}
+@media (max-width:420px){
+  .logo-text small{display:none}
+  .logo{font-size:1.12rem}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="vlog溏心91 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span class="logo-text">vlog溏心91<small>影像日志频道</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">影像日志</a></li>
+        <li><a href="#story">关于频道</a></li>
+        <li><a href="#method">拍摄方法</a></li>
+        <li><a href="#timeline">更新节奏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">原创影像日志 · 每周更新</span>
+        <h1>vlog溏心91：把平凡的一天，拍成<span>值得回放的片段</span></h1>
+        <p class="hero-lead">vlog溏心91是一档持续更新的生活记录频道。这里没有刻意编排的脚本，只有清晨六点的街角光影、手冲壶里转起来的水流、旧胶片留下的颗粒，以及一位普通创作者如何把镜头对准自己的一天。我们相信，真正打动人的影像日志，藏在细节的呼吸感里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览全部影像日志</a>
+          <a class="btn btn-ghost" href="#subscribe">订阅更新提醒</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>168</strong><span>期城市漫游日志</span></div>
+          <div><strong>92</strong><span>支胶片色调短片</span></div>
+          <div><strong>4.9</strong><span>观众平均评分</span></div>
+          <div><strong>21万</strong><span>累计观看时长（小时）</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1100&q=70" alt="创作者手持小型相机在街角取景，记录城市漫游的清晨光影" width="1100" height="733" loading="eager">
+        <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>本周新作已上线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>影像日志精选：城市漫游与日常片段</h2>
+        <p>每一期 vlog溏心91 都从一个具体的场景出发——一条巷子、一杯咖啡、一次换乘。下面这些作品按主题分类，你可以用标签筛选，也可以直接搜索标题或关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="按主题筛选影像日志">
+          <button class="tag-btn is-active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="城市漫游">城市漫游</button>
+          <button class="tag-btn" data-tag="手冲咖啡">手冲咖啡</button>
+          <button class="tag-btn" data-tag="胶片色调">胶片色调</button>
+          <button class="tag-btn" data-tag="器材笔记">器材笔记</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="workSearch" style="position:absolute;left:-9999px">搜索影像日志</label>
+          <input id="workSearch" type="search" placeholder="搜索标题或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tag="城市漫游" data-title="六点半的旧城南巷 城市漫游vlog 光影记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="清晨旧城南巷的石板路与斜射阳光，城市漫游vlog的取景场景" width="800" height="500" loading="lazy">
+            <span class="chip">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>六点半的旧城南巷</h3>
+            <p>趁着行人还没来得及把巷子踩热，vlog溏心91 用一支 35mm 定焦走完整条巷子。低角度贴地拍水痕，高角度收檐下光斑，最后在早点摊前收尾。整支片子只用了自然光和一块反光板。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="126" aria-pressed="false">♥ <span class="like-num">126</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act share-btn">分享</button>
+            </div>
+            <div class="card-foot"><span class="meta"><span>时长 09:24</span><span>4K / 25fps</span></span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手冲咖啡" data-title="手冲壶里的三十秒 慢节奏生活日志 咖啡片段">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="手冲咖啡滤杯与水流特写，慢节奏生活日志中的厨房片段" width="800" height="500" loading="lazy">
+            <span class="chip">手冲咖啡</span>
+          </div>
+          <div class="card-body">
+            <h3>手冲壶里的三十秒</h3>
+            <p>把镜头架在台面齐平的高度，让水流落进滤杯的声音成为主音轨。这期日志记录了完整的闷蒸、分段注水和等待下沉的过程，也聊了为什么我们愿意为三十秒的萃取留出整个早晨。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="98" aria-pressed="false">♥ <span class="like-num">98</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act share-btn">分享</button>
+            </div>
+            <div class="card-foot"><span class="meta"><span>时长 06:11</span><span>2.8K / 60fps</span></span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="胶片色调" data-title="颗粒与褪色 胶片色调短片 色彩笔记">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="胶片相机装卷过程的近景，胶片色调与颗粒感短片的拍摄现场" width="800" height="500" loading="lazy">
+            <span class="chip">胶片色调</span>
+          </div>
+          <div class="card-body">
+            <h3>颗粒与褪色</h3>
+            <p>vlog溏心91 做了一次反向实验：先定下最终色调，再倒推拍摄时的白平衡与曝光。短片里对比了同一场景在三种胶片模拟下的表现，也说明了高光滚降对情绪的影响。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="154" aria-pressed="false">♥ <span class="like-num">154</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act share-btn">分享</button>
+            </div>
+            <div class="card-foot"><span class="meta"><span>时长 07:52</span><span>4K / 24fps</span></span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器材笔记" data-title="一台口袋机走一整天 器材笔记 轻装出行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="小型便携相机放在木桌上，轻装出行器材笔记的展示画面" width="800" height="500" loading="lazy">
+            <span class="chip">器材笔记</span>
+          </div>
+          <div class="card-body">
+            <h3>一台口袋机走一整天</h3>
+            <p>不背稳定器、不带补光灯，只把一台口袋机塞进外套。这期器材笔记用一天的行走数据说话：有效素材率、电量消耗、以及哪些场景其实不需要那么重的设备。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="87" aria-pressed="false">♥ <span class="like-num">87</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act share-btn">分享</button>
+            </div>
+            <div class="card-foot"><span class="meta"><span>时长 08:05</span><span>2.8K / 30fps</span></span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市漫游" data-title="末班地铁的第三十秒 通勤日志 夜间影像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="夜间地铁站台与列车灯光，通勤日志中的夜间影像记录" width="800" height="500" loading="lazy">
+            <span class="chip">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>末班地铁的第三十秒</h3>
+            <p>站台灯在车窗上拖成一道线，这期日志把镜头交给等待。vlog溏心91 尝试用固定机位连拍三十秒，再在剪辑里抽掉中间帧，让时间呈现出轻微的跳跃感。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="112" aria-pressed="false">♥ <span class="like-num">112</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act share-btn">分享</button>
+            </div>
+            <div class="card-foot"><span class="meta"><span>时长 05:38</span><span>4K / 25fps</span></span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手冲咖啡" data-title="雨天的窗边工作台 生活记录频道 安静片段">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=70" alt="雨天窗边的工作台与咖啡杯，生活记录频道里的安静工作片段" width="800" height="500" loading="lazy">
+            <span class="chip">手冲咖啡</span>
+          </div>
+          <div class="card-body">
+            <h3>雨天的窗边工作台</h3>
+            <p>雨声、键盘声和杯壁碰撞声构成了这期的全部音轨。镜头不干扰桌面，只在三个时间点靠近：倒入热水、翻页、抬头看窗。安静不是空，安静是留白。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="73" aria-pressed="false">♥ <span class="like-num">73</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act share-btn">分享</button>
+            </div>
+            <div class="card-foot"><span class="meta"><span>时长 06:47</span><span>2.8K / 25fps</span></span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影像日志，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="alt-bg">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="创作者整理影像素材的工作台，体现出vlog溏心91的日志制作方式" width="900" height="600" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">About The Channel</span>
+        <h2>关于 vlog溏心91：一个人、一台相机、一份日志</h2>
+        <p>vlog溏心91 最早只是硬盘里一个随手命名的文件夹。2021 年春天，频道更新了第一期影像日志，画面还有明显的过曝，剪辑节奏也谈不上流畅，但那条片子里有一句旁白被很多观众记住——“记录不是为了证明什么，只是不想让这一天完全消失。”</p>
+        <p>此后频道逐渐形成自己的语言：偏爱自然光，习惯用定焦镜头，剪辑上倾向保留呼吸和等待。做城市漫游时，会提前一周踩点确认光线方向；做手冲咖啡这类生活片段时，更愿意让环境声完整保留。vlog溏心91 不追求高密度的信息输出，而是希望每一期都能被完整看完。</p>
+        <ul class="feature-list">
+          <li><span class="ic" aria-hidden="true">1</span><span><strong>真实优先</strong><span>不使用摆拍剧情，画面里的犹豫、停顿与失误如实保留。</span></span></li>
+          <li><span class="ic" aria-hidden="true">2</span><span><strong>光影决定叙事</strong><span>先确定一天中哪个时段的光线合适，再决定拍什么。</span></span></li>
+          <li><span class="ic" aria-hidden="true">3</span><span><strong>声音与画面同权</strong><span>爆炸音、脚步声、水声都是日志的一部分，做足录音准备。</span></span></li>
+          <li><span class="ic" aria-hidden="true">4</span><span><strong>轻装与可持续</strong><span>用尽量轻的器材完成拍摄，让记录这件事可以长期坚持。</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section id="method">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Method &amp; Craft</span>
+        <h2>拍摄方法：一支影像日志如何被完成</h2>
+        <p>很多观众询问 vlog溏心91 的成片流程。下面把这个过程拆成四个环节，从选题到交付，每一步都有可以复用的判断标准。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=700&q=70" alt="创作者在街边观察光线方向，为影像日志选题做前期准备" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一、选题：从具体的一分钟开始</h3>
+            <p>不做“关于生活”的宏大题目。选题的来源通常是一次真实的停留：等一盏灯、等一杯咖啡、等一班车。具体到一分钟的场景，观众才更容易进入。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=700&q=70" alt="拍摄者在户外手持相机取景，记录户外影像日志的画面" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>二、拍摄：定焦与固定视角</h3>
+            <p>一支 35mm 或 50mm 定焦，两个固定机位加一次手持跟拍。固定机位负责稳定和等待，手持负责情绪和跟随，两者交替使用，剪辑时自然形成节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551269901-5c5e14c25df7?auto=format&fit=crop&w=700&q=70" alt="剪辑软件时间轴上的影像素材，呈现vlog溏心91的后期剪辑流程" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>三、剪辑：让呼吸留在片子里</h3>
+            <p>先粗剪顺场景，再处理声画对齐。vlog溏心91 的常见做法是保留两到三处“什么都没发生”的镜头，它们承担了段落之间的过渡，也让观众有时间看清画面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="成片交付前的画面校色对照，胶片色调短片调色环节" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>四、调色：克制是最难的部分</h3>
+            <p>调色只做三件事：统一白平衡、压住高光、给暗部一点温度。胶片色调不是滤镜叠加，而是让不同时段的素材在同一支片子里看起来属于同一天。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Update Rhythm</span>
+        <h2>更新节奏与频道动态</h2>
+        <p>vlog溏心91 保持每周四晚上更新的习惯，遇到需要长时间跟拍的选题会提前预告。以下是近期的更新安排与制作记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季城市漫游系列开启</h3>
+          <p>连续四期走访老城区清晨时段，重点记录冬季低角度阳光穿过骑楼的效果。第一期已完成外拍，正在进行声音整理。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>手冲咖啡月度日志上线</h3>
+          <p>这一期把拍摄时间固定在早晨七点，讨论水温、研磨与画面节奏之间的关系，评论区反馈最为热烈。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>胶片色调专题短片完成</h3>
+          <p>用同一支镜头拍摄同一场景，再对比三种后期路径。该片被多家影像社区转载，成为频道目前为止观看完成率最高的一期。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>器材笔记：轻装出行实验</h3>
+          <p>尝试仅携带一台口袋机完成一整天的拍摄，记录了素材有效率与体力消耗的对比数据，为后续装备清单提供依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2>常见问题</h2>
+        <p>关于 vlog溏心91 的更新、器材、授权与观众投稿，这里集中回答被问得最多的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">频道多久更新一次？</button>
+          <div class="faq-a">通常每周四晚间更新一期，时长为五到十分钟。若遇到需要跨天跟拍的选题，会提前一周在动态中说明，避免观众空等。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄使用哪些器材？</button>
+          <div class="faq-a">主力设备是一台无反相机配 35mm 定焦，辅以一台口袋机和一支小型指向性麦克风。部分夜景与延时镜头使用三脚架固定拍摄。器材清单会在每期简介中列出。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以转载或二次使用影像日志吗？</button>
+          <div class="faq-a">非商业用途的转载需注明来源为 vlog溏心91 并保留原链接；商业用途、二次剪辑或加入其他作品，请先通过页面底部的联系方式取得授权。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众可以投稿选题吗？</button>
+          <div class="faq-a">可以。欢迎提交你所在城市里值得记录的角落、一条路线或一个具体的时刻。投稿请说明地点、时间与光线条件，被采纳的选题会在片尾署名致谢。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么画面里保留了很多空白镜头？</button>
+          <div class="faq-a">这些镜头承担的是段落之间的呼吸。影像日志的节奏如果一直处于信息高密度状态，观众会疲于跟随。留白的镜头让前后画面有时间被真正看见。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe CTA -->
+  <section id="subscribe">
+    <div class="container">
+      <div class="cta">
+        <h2>订阅 vlog溏心91 的更新提醒</h2>
+        <p>留下你的邮箱，每期影像日志上线时收到一封简短的更新信，包含本期主题、拍摄地点与可用时间。我们不会发送与频道无关的内容。</p>
+        <form class="field" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line"><span class="logo-mark" aria-hidden="true">91</span>vlog溏心91</div>
+        <p style="font-size:.9rem;max-width:26em">专注原创影像日志的创作频道，记录城市漫游、手冲咖啡、胶片色调与日常片段，分享真实可复用的拍摄与剪辑思路。</p>
+        <div class="footer-actions">
+          <button class="foot-btn" id="copyLink">复制本页链接</button>
+          <button class="foot-btn" id="shareHint">分享给朋友</button>
+          <button class="foot-btn" id="reportBtn">内容反馈</button>
+        </div>
+      </div>
+      <div>
+        <h4>频道内容</h4>
+        <ul>
+          <li><a href="#works">影像日志精选</a></li>
+          <li><a href="#story">关于 vlog溏心91</a></li>
+          <li><a href="#method">拍摄方法</a></li>
+          <li><a href="#timeline">更新节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题分类</h4>
+        <ul>
+          <li><a href="#works">城市漫游 vlog</a></li>
+          <li><a href="#works">手冲咖啡片段</a></li>
+          <li><a href="#works">胶片色调短片</a></li>
+          <li><a href="#works">器材笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与联系</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#faq">授权与转载</a></li>
+          <li><a href="#subscribe">观众投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 vlog溏心91 影像日志频道 · 保留所有权利</span>
+      <span>本站内容为原创影像日志展示，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕" : "☰";
+    navToggle.setAttribute("aria-label", open ? "收起导航菜单" : "展开导航菜单");
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && mainNav.classList.contains("open")){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰";
+      navToggle.setAttribute("aria-label","展开导航菜单");
+    }
+  });
+
+  /* ---------- Filter by tag ---------- */
+  var tagBar = document.getElementById("tagBar");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#workGrid .card"));
+  var emptyTip = document.getElementById("emptyTip");
+  var searchInput = document.getElementById("workSearch");
+  var activeTag = "全部";
+
+  function applyFilters(){
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === "全部") || (card.getAttribute("data-tag") === activeTag);
+      var text = (card.getAttribute("data-title") || "") + " " + card.textContent;
+      var kwOk = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle("show", visible === 0);
+  }
+
+  tagBar.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag-btn");
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll(".tag-btn"), function(b){
+      b.classList.remove("is-active");
+    });
+    btn.classList.add("is-active");
+    activeTag = btn.getAttribute("data-tag");
+    applyFilters();
+  });
+
+  searchInput.addEventListener("input", applyFilters);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* ---------- Like / Save / Share ---------- */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var num = btn.querySelector(".like-num");
+      var base = parseInt(btn.getAttribute("data-count"), 10);
+      var liked = btn.classList.toggle("is-liked");
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? "已点赞，感谢支持这支影像日志" : "已取消点赞");
+    });
+  });
+
+  document.querySelectorAll(".save-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var saved = btn.classList.toggle("is-saved");
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+      showToast(saved ? "已收藏到你的观影清单" : "已取消收藏");
+    });
+  });
+
+  document.querySelectorAll(".share-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var card = btn.closest(".card");
+      var title = (card && card.querySelector("h3")) ? card.querySelector("h3").textContent : "vlog溏心91";
+      if(navigator.share){
+        navigator.share({title: title, text: title + " · vlog溏心91", url: location.href}).catch(function(){});
+      }else{
+        showToast("已生成分享提示，可复制链接发送给朋友");
+      }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll("#faqList .faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll("#faqList .faq-item").forEach(function(other){
+        other.classList.remove("open");
+        other.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if(!isOpen){
+        item.classList.add("open");
+        q.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  /* ---------- Subscribe ---------- */
+  var subForm = document.getElementById("subForm");
+  subForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = document.getElementById("subEmail");
+    var val = (email.value || "").trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast("请输入有效的邮箱地址，例如 name@example.com");
+      email.focus();
+      return;
+    }
+    showToast("订阅成功，下一期影像日志上线时会通知你");
+    subForm.reset();
+  });
+
+  /* ---------- Footer actions ---------- */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("页面链接已复制到剪贴板");
+      }).catch(function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    }else{
+      showToast("当前环境不支持自动复制，请手动复制地址栏链接");
+    }
+  });
+
+  document.getElementById("shareHint").addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({title:"vlog溏心91 原创影像日志", url: location.href}).catch(function(){});
+    }else{
+      showToast("分享提示已生成：把链接发给朋友即可一起观看");
+    }
+  });
+
+  document.getElementById("reportBtn").addEventListener("click", function(){
+    showToast("反馈已收到，我们会在三个工作日内核对并回复");
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById("toTop");
+  var onScroll = function(){
+    toTop.classList.toggle("show", window.scrollY > 480);
+  };
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+  </html>
